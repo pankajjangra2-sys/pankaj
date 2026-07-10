@@ -1,0 +1,112 @@
+{
+  "project_name": "Core Sure Business Services",
+  "theme_strategy": {
+    "mode": "light",
+    "rationale": "Financial services and bookkeeping require high trust, clarity, and readability. We are combining a clean 'Swiss Brutalism' light theme with a bold Orange accent for energetic contrast. Dark theme will be applied to specific sections (like Footer and Hero CTA block) to create visual tension."
+  },
+  "typography": {
+    "headings": {
+      "family": "'Cabinet Grotesk', 'Clash Display', sans-serif",
+      "weights": ["300", "800"],
+      "styling": "tracking-tight, leading-none, massive scales for H1 (text-5xl to text-6xl+). Do NOT use Inter for headings."
+    },
+    "body": {
+      "family": "'Satoshi', 'IBM Plex Sans', sans-serif",
+      "weights": ["400", "500"],
+      "styling": "tracking-normal, leading-relaxed, highly legible."
+    },
+    "pricing_numbers": {
+      "family": "'JetBrains Mono', 'Space Mono', monospace",
+      "styling": "tabular-nums tracking-tighter for exact price clarity."
+    }
+  },
+  "colors": {
+    "primary": "#FF5A00",
+    "primary_hover": "#E04F00",
+    "background": "#FAFAFA",
+    "foreground": "#0A0A0A",
+    "card": "#FFFFFF",
+    "card_foreground": "#0A0A0A",
+    "border": "#E4E4E7",
+    "muted": "#F4F4F5",
+    "muted_foreground": "#71717A",
+    "accent_subtle": "#FFF3ED",
+    "dark_surface": "#0A0A0A",
+    "dark_border": "#27272A",
+    "forbidden_colors": ["#1B93A4", "generic saas blue"]
+  },
+  "visual_enhancers": {
+    "surfaces": "Use 'Grid Borders' layout (The Technical Look). Exposed skeletons with 1px border-border lines dividing sections, especially in Pricing and Services pages.",
+    "shadows": "Minimal to none. Use sharp, distinct borders (1px solid) instead of soft drop shadows to convey precision and mathematical exactness.",
+    "radius": "rounded-none or minimal rounded-sm for a precise, authoritative edge.",
+    "motion": "Subtle framer-motion micro-interactions (translate-y-1 on hover) on cards. Use 'Tracing Beam' inspired effects for the Skydo payment links.",
+    "glassmorphism": "Only use for sticky headers: backdrop-blur-xl bg-white/70 with a delicate 1px border-b."
+  },
+  "grids_and_layouts": {
+    "general": "Generous Spacing Philosophy (p-8 to p-24) to avoid cramped data. Optical alignment over strict geometric centering.",
+    "hero": "Asymmetric bento grid. Left side: Massive typography and primary CTA. Right side: strict overlapping images of professionals.",
+    "services": "High Density Grid (MODE B) - grid-cols-1 md:grid-cols-2 lg:grid-cols-4 with gap-0 and 1px borders between them (border-collapse look).",
+    "pricing": "Grid layout highlighting 'Monthly FTE Bookkeeping' as the premium hero tier. Ensure tabular fonts for numbers."
+  },
+  "pages_and_routes": [
+    "/ (Home)", 
+    "/about (About Us)", 
+    "/services (Services)", 
+    "/pricing (Pricing)", 
+    "/blog (Blog)", 
+    "/appointment (Appointment Us)"
+  ],
+  "content_requirements": {
+    "pricing": {
+      "hourly": "$9.99/hr (Bookkeeping task)",
+      "weekly": "$320 (40 hour work bookkeeping)",
+      "monthly_bookkeeping": "$1,499 (Monthly FTE for Bookkeeping)",
+      "monthly_ap": "$2,199 (Monthly full-time dedicated staff for Accounts Payable)",
+      "badges": "1 Week Free Trial (Must be highly visible on pricing page)",
+      "cta": "Skydo Payment Link Integration (Buttons must explicitly say 'Pay via Skydo')"
+    },
+    "company": {
+      "name": "Core Sure Business Services",
+      "services": ["Bookkeeping", "Accounting", "Accounts Payable", "Accounts Receivable"],
+      "social_links": ["Facebook", "LinkedIn", "Twitter"]
+    }
+  },
+  "image_urls": {
+    "hero_collaboration": {
+      "url": "https://images.unsplash.com/photo-1517048676732-d65bc937f952",
+      "description": "Team collaborating at a table. Establishes immediate trust and human connection for the Home page hero.",
+      "placement": "Home Page Hero"
+    },
+    "accounting_details": {
+      "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+      "description": "Close up of person with laptop and notebook. Signals meticulous accounting work.",
+      "placement": "Services Page / Bookkeeping Section"
+    },
+    "team_meeting": {
+      "url": "https://images.unsplash.com/photo-1568992687947-868a62a9f521",
+      "description": "Professional business team meeting.",
+      "placement": "About Us Page"
+    },
+    "modern_desk": {
+      "url": "https://images.unsplash.com/photo-1623177623442-979c1e42c255",
+      "description": "Clean modern office desk with laptop.",
+      "placement": "Appointment Page / Contact Background"
+    }
+  },
+  "instructions_to_main_agent": {
+    "routing": "Use React Router (react-router-dom) to establish the 6 required pages. Create a persistent Header with navigation and a Footer with the requested social links.",
+    "pricing_implementation": "Construct exactly 4 pricing tiers matching the content_requirements. The '1 Week Free Trial' must be styled as a distinct badge. CTAs must represent Skydo payment links.",
+    "services_implementation": "Break down Bookkeeping, Accounting, Accounts Payable, and Accounts Receivable into distinct visually appealing bento blocks.",
+    "appointment_implementation": "Build a comprehensive contact/appointment form using Shadcn components (Input, Textarea, Button). Form submission can be mocked.",
+    "styling_execution": "Enforce the Orange (#FF5A00) and Black/White contrast heavily. Do NOT default to basic rounded cards; use the 'Technical Look' with exposed grid lines and sharp corners.",
+    "icons": "Use lucide-react. Do not use emojis."
+  },
+  "universal_guidelines_for_main_agent": [
+    "Do not converge toward generic 'AI slop' gradients or soft blue rounded cards. Maintain a sharp, authoritative, and distinctive aesthetic.",
+    "All interactive elements (buttons, links, form inputs) MUST have robust data-testid attributes (e.g. data-testid='pricing-skydo-btn').",
+    "Never use AI emoji characters for icons or bullet points.",
+    "Create depth through layered design (z-index) and high-contrast borders rather than muddy shadows.",
+    "Implement micro-animations on hover for all buttons and service cards.",
+    "Ensure Header has a non-transparent background (glassmorphism is acceptable) so text is always readable over scrolling content."
+  ]
+}
