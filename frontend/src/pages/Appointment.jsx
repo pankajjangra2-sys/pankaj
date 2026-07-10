@@ -38,6 +38,11 @@ export default function Appointment() {
       await axios.post(`${API}/appointments`, form);
       setSubmitted(true);
       toast.success("Appointment request received! We'll contact you within 24 hours.");
+      const subject = encodeURIComponent(`Appointment Request — ${form.service} — ${form.name}`);
+      const body = encodeURIComponent(
+        `Name: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\nCompany: ${form.company || "-"}\nService: ${form.service}\nPreferred Date: ${form.preferred_date}\nPreferred Time: ${form.preferred_time}\n\nMessage:\n${form.message || "-"}`
+      );
+      window.location.href = `mailto:info@coresure.us?subject=${subject}&body=${body}`;
     } catch (err) {
       toast.error("Something went wrong. Please try again or email info@coresure.us");
     } finally {
@@ -66,7 +71,10 @@ export default function Appointment() {
             <ul className="mt-8 space-y-6 text-sm">
               <li className="flex items-start gap-3">
                 <Mail size={18} className="text-[#FF5A00] mt-0.5" />
-                <div><p className="font-bold">Email</p><p className="text-zinc-400 mt-0.5">info@coresure.us</p></div>
+                <div>
+                  <p className="font-bold">Email</p>
+                  <a href="mailto:info@coresure.us" data-testid="appointment-email-link" className="text-zinc-400 mt-0.5 hover:text-[#FF5A00] transition-colors">info@coresure.us</a>
+                </div>
               </li>
               <li className="flex items-start gap-3">
                 <Phone size={18} className="text-[#FF5A00] mt-0.5" />
@@ -93,7 +101,7 @@ export default function Appointment() {
                 <CheckCircle2 size={48} className="text-[#FF5A00] mx-auto" />
                 <h2 className="font-heading font-extrabold text-2xl mt-4">Request received!</h2>
                 <p className="text-muted-foreground mt-3 max-w-md mx-auto leading-relaxed">
-                  Thank you, {form.name.split(" ")[0]}. Our team will contact you at {form.email} within 24 hours to confirm your appointment and set up your free trial week.
+                  Thank you, {form.name.split(" ")[0]}. Our team will contact you at {form.email} within 24 hours to confirm your appointment and set up your free trial week. Your email app should open with the details pre-filled — just hit send to reach us at info@coresure.us.
                 </p>
                 <button
                   data-testid="appointment-book-another"

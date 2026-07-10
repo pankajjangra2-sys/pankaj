@@ -21,10 +21,17 @@ Create a USA & Canada bookkeeping, accounting, accounts payable, accounts receiv
 - Footer: Facebook/LinkedIn/Twitter/Instagram links, contact info, Skydo link
 - Testing: iteration_1 — 100% backend & frontend pass
 
+## Update (June 2026 — Iteration 2)
+- Company name → "Core Sure Business Services Private Limited" (footer, copyright, About)
+- Removed all Skydo payment links (pricing buttons, footer, FAQ) → replaced with mailto:info@coresure.us email buttons
+- Appointment form: after DB save, opens user's email client (Outlook) with prefilled details to info@coresure.us
+- Real links: Facebook https://www.facebook.com/coresureoutsourcing, LinkedIn https://www.linkedin.com/company/71506340/ (public form of admin URL provided), Blogger link in footer + blog page
+- Removed Twitter/Instagram placeholders
+
 ## Backlog
-- P0: Replace placeholder Skydo URL, social URLs, phone number with real ones (need from user)
+- P0: Confirm PUBLIC Blogger URL (provided link is an admin dashboard URL that requires login)
 - P1: Email notification on new appointment (Resend/SendGrid); admin view of appointments
-- P2: Testimonials section, blog admin panel, SEO meta tags/sitemap, live chat
+- P2: Testimonials section, SEO meta tags/sitemap, live chat
 
 ## Test Credentials
 None — no auth in this app.

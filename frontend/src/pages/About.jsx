@@ -26,7 +26,7 @@ export default function About() {
             <h2 className="font-heading font-extrabold text-3xl tracking-tight">Our story</h2>
             <div className="mt-6 space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                Core Sure Business Services was founded on a simple observation: small and mid-sized businesses across the USA and Canada were paying too much for bookkeeping — or worse, doing it themselves at midnight after a full day of running their company.
+                Core Sure Business Services Private Limited was founded on a simple observation: small and mid-sized businesses across the USA and Canada were paying too much for bookkeeping — or worse, doing it themselves at midnight after a full day of running their company.
               </p>
               <p>
                 We built a different model. By combining experienced accounting professionals with efficient remote delivery, we provide the same quality as an in-house hire at a fraction of the cost — starting at just $9.99 per hour.

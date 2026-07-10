@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ExternalLink } from "lucide-react";
 import { blogPosts } from "@/data/blogPosts";
 
 export default function Blog() {
@@ -14,6 +14,15 @@ export default function Blog() {
           <p className="mt-6 text-base md:text-lg text-muted-foreground max-w-2xl leading-relaxed">
             Practical bookkeeping, accounting, AP and AR advice for US and Canadian business owners.
           </p>
+          <a
+            href="https://www.blogger.com/blog/posts/237350172922570442"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-testid="blog-blogger-link"
+            className="inline-flex items-center gap-2 border border-foreground font-bold text-sm px-6 py-3 mt-6 hover:bg-foreground hover:text-white transition-colors"
+          >
+            Read more on our Blogger page <ExternalLink size={15} />
+          </a>
         </div>
       </section>
 

@@ -1,7 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, ExternalLink, Gift } from "lucide-react";
-
-const SKYDO_URL = "https://pay.skydo.com/coresure";
+import { ArrowRight, CheckCircle2, Mail, Gift } from "lucide-react";
 
 const tiers = [
   {
@@ -106,24 +104,22 @@ export default function Pricing() {
                     Start Free Trial <ArrowRight size={15} />
                   </Link>
                   <a
-                    href={SKYDO_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-testid={`pricing-skydo-btn-${tier.id}`}
+                    href={`mailto:info@coresure.us?subject=${encodeURIComponent(`Inquiry: ${tier.name} (${tier.price}${tier.unit})`)}`}
+                    data-testid={`pricing-email-btn-${tier.id}`}
                     className={`flex items-center justify-center gap-2 border font-bold px-4 py-3.5 text-sm transition-colors ${
                       tier.highlighted
                         ? "border-zinc-600 text-white hover:border-[#FF5A00] hover:text-[#FF5A00]"
                         : "border-foreground hover:border-[#FF5A00] hover:text-[#FF5A00]"
                     }`}
                   >
-                    Pay via Skydo <ExternalLink size={14} />
+                    Email Us <Mail size={14} />
                   </a>
                 </div>
               </div>
             ))}
           </div>
           <p className="text-center text-sm text-muted-foreground mt-8">
-            All payments securely processed via <span className="font-bold text-foreground">Skydo</span> — supporting USD payments from the USA &amp; Canada.
+            Questions about a plan? Email us at <a href="mailto:info@coresure.us" className="font-bold text-foreground hover:text-[#FF5A00]">info@coresure.us</a>.
           </p>
         </div>
       </section>
@@ -136,7 +132,7 @@ export default function Pricing() {
               ["How does the 1-week free trial work?", "Book an appointment, tell us about your business, and we'll assign a bookkeeper for one full week — completely free, no credit card required. Keep working with us only if you're happy."],
               ["Are there any long-term contracts?", "No. All plans are month-to-month (or hour-to-hour). Cancel anytime with no penalties or fees."],
               ["What's the difference between Weekly and Monthly FTE?", "Weekly ($320) gives you 40 hours of bookkeeping in a given week. Monthly FTE ($1,499) gives you a permanently assigned full-time bookkeeper every month at a better effective rate."],
-              ["How do I pay?", "We invoice via Skydo, which supports secure USD payments from US and Canadian bank accounts and cards."],
+              ["How do I pay?", "We send a monthly invoice by email with secure USD payment options for US and Canadian businesses. Email info@coresure.us for details."],
               ["Can I combine services?", "Absolutely. Many clients pair Monthly FTE Bookkeeping with a dedicated AP specialist. We'll tailor a bundle in your free consultation."],
             ].map(([q, a], i) => (
               <div key={q} className={`p-6 ${i !== 0 ? "border-t border-border" : ""}`}>
