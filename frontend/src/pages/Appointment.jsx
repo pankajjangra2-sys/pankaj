@@ -78,7 +78,10 @@ export default function Appointment() {
               </li>
               <li className="flex items-start gap-3">
                 <Phone size={18} className="text-[#FF5A00] mt-0.5" />
-                <div><p className="font-bold">Phone</p><p className="text-zinc-400 mt-0.5">+1 (800) 555-0199</p></div>
+                <div>
+                  <p className="font-bold">Phone / WhatsApp</p>
+                  <a href="https://wa.me/919034950501" target="_blank" rel="noopener noreferrer" data-testid="appointment-whatsapp-link" className="text-zinc-400 mt-0.5 hover:text-[#FF5A00] transition-colors">+91-9034950501</a>
+                </div>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin size={18} className="text-[#FF5A00] mt-0.5" />

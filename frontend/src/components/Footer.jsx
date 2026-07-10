@@ -61,7 +61,11 @@ export const Footer = () => (
                 <Mail size={16} className="mt-0.5 text-[#FF5A00]" /> info@coresure.us
               </a>
             </li>
-            <li className="flex items-start gap-2"><Phone size={16} className="mt-0.5 text-[#FF5A00]" /> +1 (800) 555-0199</li>
+            <li>
+              <a href="https://wa.me/919034950501" target="_blank" rel="noopener noreferrer" data-testid="footer-phone-link" className="flex items-start gap-2 hover:text-[#FF5A00] transition-colors">
+                <Phone size={16} className="mt-0.5 text-[#FF5A00]" /> +91-9034950501 (WhatsApp)
+              </a>
+            </li>
             <li className="flex items-start gap-2"><MapPin size={16} className="mt-0.5 text-[#FF5A00]" /> Serving USA &amp; Canada</li>
           </ul>
           <a
